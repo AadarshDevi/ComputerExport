@@ -18,6 +18,8 @@
 3. HandBrake
 4. DaVinchi Resolve
 5. LibreOffice Suite
+6. Explorer++
+7. Rufus
 
 ## Distros
 1. BalenaEtcher
@@ -47,6 +49,7 @@
 4. Blender 5.3 (later  on: 5.1, 5.2)
 5. Affinity
 6. Huion Tablet + Tablet Driver
+7. Build Aseprite
 
 ## Game Development
 1. Godot
