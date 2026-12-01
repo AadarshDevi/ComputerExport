@@ -128,3 +128,4 @@
 1. Huion Drawing tablet (Both)
 2. Silicon Labs CP210X Driver
 3. CH340 Driver
+4. STM32 Driver: STM32 Nucleo F44...
