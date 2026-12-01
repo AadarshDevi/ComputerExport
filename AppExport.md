@@ -85,7 +85,7 @@
 8. Docker
 9. ESP-IDF
 10. ninja
-11. 
+11. pip
 
 ## Electronics
 1. KiCad
