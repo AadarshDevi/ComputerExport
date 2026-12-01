@@ -14,7 +14,7 @@
 
 ### Extra
 1. OBS
-2. Audacity 3 & 4
+2. Audacity 3 & 4 ~ Plugin: FFmpeg for Audacity
 3. HandBrake
 4. DaVinchi Resolve
 5. LibreOffice Suite
@@ -115,3 +115,8 @@
 3. Project Tomorrow
 4. Tyr
 5. 
+
+## WSL
+1. Install Ubuntu
+2. Install inside: rpm and deb dev tools
+3. Install apt, and maybe sudo
