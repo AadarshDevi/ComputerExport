@@ -16,17 +16,37 @@
 1. OBS
 2. Audacity 3 & 4
 3. HandBrake
+4. DaVinchi Resolve
+5. LibreOffice Suite
+
+## Distros
+1. BalenaEtcher
+2. Fedora Media Writer
+3. 
+
+## LaTex
+1. TeXworks
+2. MiKTeX
+
+## Database
+1. MySQL
+2. Posgress
+3. MongoDB
+4. SQLite
+5. DB Browser for SQLite
+6. 
 
 ### Extra
 1. SceneBuilder
+2. QGroundControl
 
 ## Digital Art
 1. Inkscape
 2. Krita
 3. GIMP
-4. Blender 5.3
+4. Blender 5.3 (later  on: 5.1, 5.2)
 5. Affinity
-6. Huion Tablet
+6. Huion Tablet + Tablet Driver
 
 ## Game Development
 1. Godot
@@ -64,6 +84,8 @@
 7. Wix Toolkit
 8. Docker
 9. ESP-IDF
+10. ninja
+11. 
 
 ## Electronics
 1. KiCad
@@ -75,7 +97,18 @@
 4. Intellij IDEA
 5. PyCharm
 6. CLion
-7. RustRover
-8. Zed
-9. Arduino IDE
-10. Arduino App Lab
+7. GitHub Desktop
+8. RustRover
+
+## CLI
+1. Powershell 7
+9. Zed
+10. Arduino IDE
+11. Arduino App Lab
+
+## Games
+1. Aviassembly
+2. ISO-CORE Playtest
+3. Project Tomorrow
+4. Tyr
+5. 
