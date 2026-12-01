@@ -89,6 +89,8 @@
 9. ESP-IDF
 10. ninja
 11. pip
+12. npm
+13. cargo
 
 ## Electronics
 1. KiCad
@@ -102,12 +104,13 @@
 6. CLion
 7. GitHub Desktop
 8. RustRover
-
-## CLI
-1. Powershell 7
 9. Zed
 10. Arduino IDE
 11. Arduino App Lab
+
+## CLI
+1. Powershell 7
+2. Git Bash
 
 ## Games
 1. Aviassembly
