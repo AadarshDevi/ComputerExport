@@ -120,3 +120,8 @@
 1. Install Ubuntu
 2. Install inside: rpm and deb dev tools
 3. Install apt, and maybe sudo
+
+## Drivers
+1. Huion Drawing tablet (Both)
+2. Silicon Labs CP210X Driver
+3. CH340 Driver
