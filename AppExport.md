@@ -76,6 +76,7 @@
 3. sdkman
 4. chocolatey
 5. winget
+6. scoop
 
 ## Frameworks
 1. Maven
